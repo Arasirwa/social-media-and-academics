@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "social-media-academics"
 version = "1.0.0"
-description = "CRISP-DM analysis of student social media use, wellbeing and academic impact, with an early-warning model and behavioural personas."
+description = "Analysis of student social media use, wellbeing and academic impact, with an early-warning model and behavioural personas."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

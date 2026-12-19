@@ -10,12 +10,12 @@ Universities rarely see *when* digital habits start to harm students until grade
 
 | | |
 |---|---|
-|  **Usage & sleep are the levers** | Students reporting academic impact use social media **1.7 h/day more** and sleep **1.5 h/night less** (both large effects, p < 10⁻⁶³). In a multivariable model, each extra hour of use multiplies the odds of reporting impact by **~7**; each extra hour of sleep cuts them by **two-thirds**, and each effect holds after controlling for the other. |
-|  **Gender doesn't matter; platform does** | No gender difference in impact (65% vs 63%) or usage after Holm correction. Platform is strongly associated (Cramér's V = 0.55): TikTok 94% and WhatsApp 100% vs LinkedIn 0% and Facebook 30%. |
-|  **Hidden effects revealed by adjustment** | At the *same* usage and sleep, students **in a relationship** have ~85% lower odds of reporting impact, and **graduates** have ~2.3× higher odds than undergraduates, even though their raw rate is lower. |
-|  **Target proxy leakage** | `addicted_score` alone predicts the target with AUC 0.997 (≤ 5 → always "No", ≥ 7 → always "Yes"). The original "97.7% accurate" model was largely restating the questionnaire. |
-|  **Honest early-warning model** | Gradient Boosting on **usage, sleep, platform and demographics only** (no psychological survey): hold-out **ROC AUC 0.969**, precision 0.95, recall 0.89. |
-|  **Four risk-tiered personas** | Mindful Minimalists (14%) → Balanced Scrollers (26%) → Strained Socialites (33%) → Burnouts in Progress (26%). Reported impact runs **0% → 17% → 100% → 100%**, so **six in ten students** are in the two highest-risk tiers. |
+| **Usage & sleep are the levers** | Students reporting academic impact use social media **1.7 h/day more** and sleep **1.5 h/night less** (both large effects, p < 10⁻⁶³). In a multivariable model, each extra hour of use multiplies the odds of reporting impact by **~7**; each extra hour of sleep cuts them by **two-thirds**, and each effect holds after controlling for the other. |
+| **Gender doesn't matter; platform does** | No gender difference in impact (65% vs 63%) or usage after Holm correction. Platform is strongly associated (Cramér's V = 0.55): TikTok 94% and WhatsApp 100% vs LinkedIn 0% and Facebook 30%. |
+| **Hidden effects revealed by adjustment** | At the *same* usage and sleep, students **in a relationship** have ~85% lower odds of reporting impact, and **graduates** have ~2.3× higher odds than undergraduates, even though their raw rate is lower. |
+| **Target proxy leakage** | `addicted_score` alone predicts the target with AUC 0.997 (≤ 5 → always "No", ≥ 7 → always "Yes"). The original "97.7% accurate" model was largely restating the questionnaire. |
+| **Honest early-warning model** | Gradient Boosting on **usage, sleep, platform and demographics only** (no psychological survey): hold-out **ROC AUC 0.969**, precision 0.95, recall 0.89. |
+| **Four risk-tiered personas** | Mindful Minimalists (14%) → Balanced Scrollers (26%) → Strained Socialites (33%) → Burnouts in Progress (26%). Reported impact runs **0% → 17% → 100% → 100%**, so **six in ten students** are in the two highest-risk tiers. |
 
 <p align="center">
   <img src="reports/figures/02_impact_rate_by_group.png" width="90%"><br>
@@ -42,15 +42,15 @@ Universities rarely see *when* digital habits start to harm students until grade
 
 | ID | Hypothesis | Result | Effect |
 |---|---|---|---|
-| H1–H4 | Impacted students use more, sleep less, have worse mental health and higher addiction | ✅ all rejected H₀ | large (r = 0.77–0.99) |
-| H5 | More usage ↔ less sleep | ✅ | ρ = −0.81 |
-| H6 | More addiction ↔ worse mental health | ✅ | ρ = −0.95 |
-| H7 | Impact depends on gender | ❌ | V = 0.03 |
-| H8 | Impact depends on platform | ✅ | V = 0.55 |
-| H9 | Impact depends on academic level | ✅ | V = 0.12 (small) |
-| H10 | Addiction differs by relationship status | ❌ | ε² = 0.007 |
-| H11 | Usage differs by gender | ❌ (significant before correction only) | r = 0.07 |
-| H12 | Mental health differs across sleep bands | ✅ | ε² = 0.54 |
+| H1–H4 | Impacted students use more, sleep less, have worse mental health and higher addiction | Supported (all four) | large (r = 0.77–0.99) |
+| H5 | More usage ↔ less sleep | Supported | ρ = −0.81 |
+| H6 | More addiction ↔ worse mental health | Supported | ρ = −0.95 |
+| H7 | Impact depends on gender | Not supported | V = 0.03 |
+| H8 | Impact depends on platform | Supported | V = 0.55 |
+| H9 | Impact depends on academic level | Supported | V = 0.12 (small) |
+| H10 | Addiction differs by relationship status | Not supported | ε² = 0.007 |
+| H11 | Usage differs by gender | Not supported (significant before correction only) | r = 0.07 |
+| H12 | Mental health differs across sleep bands | Supported | ε² = 0.54 |
 
 Full table: [`reports/hypothesis_test_results.csv`](reports/hypothesis_test_results.csv)
 

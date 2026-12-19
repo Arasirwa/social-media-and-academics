@@ -1,4 +1,4 @@
-"""End-to-end pipeline (CRISP-DM *Deployment* phase).
+"""End-to-end pipeline: train the early-warning model and score new survey data.
 
 Usage
 -----
