@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Generated artefacts (rebuild with `python -m social_media_academics train`)
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+reports/scored_students.csv
+reports/segments/
+
+# Local working report (not committed)
+REPORT.md
