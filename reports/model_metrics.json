@@ -1,0 +1,18 @@
+{
+  "feature_set": "behavioural",
+  "model": "Gradient Boosting",
+  "threshold": 0.6,
+  "holdout_metrics": {
+    "threshold": 0.6,
+    "roc_auc": 0.969,
+    "avg_precision": 0.9838,
+    "accuracy": 0.9034,
+    "balanced_accuracy": 0.9072,
+    "precision": 0.9528,
+    "recall": 0.8938,
+    "f1": 0.9224,
+    "brier": 0.0671
+  },
+  "n_train": 528,
+  "n_test": 176
+}
