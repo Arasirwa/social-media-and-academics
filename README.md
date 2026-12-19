@@ -1,6 +1,6 @@
 # Digital Distraction, Academic Decline
 
-**Social media use, sleep, mental health and academic impact among 705 students: a CRISP-DM project with hypothesis testing, an early-warning classifier and behavioural personas.**
+**Social media use, sleep, mental health and academic impact among 705 students**
 
 Universities rarely see *when* digital habits start to harm students until grades have already slipped. This project asks which behaviours are linked to students reporting that social media hurts their studies, tests those links formally, builds a questionnaire-free early-warning model, and segments students into personas that each map to a proportionate intervention.
 
@@ -24,17 +24,17 @@ Universities rarely see *when* digital habits start to harm students until grade
 
 ---
 
-## CRISP-DM roadmap
+## Notebooks
 
-| Phase | Notebook | What's inside |
-|---|---|---|
-| 1 · Business Understanding | [`01_business_and_data_understanding`](notebooks/01_business_and_data_understanding.ipynb) | Problem, objectives, success criteria, ethics |
-| 2 · Data Understanding | [`01`](notebooks/01_business_and_data_understanding.ipynb) · [`02_exploratory_data_analysis`](notebooks/02_exploratory_data_analysis.ipynb) | Quality audit (found a hidden duplicate), univariate, bivariate and multivariate EDA |
-| 2 · Data Understanding | [`03_hypothesis_testing`](notebooks/03_hypothesis_testing.ipynb) | 12 pre-specified hypotheses, assumption checks, Holm correction, effect sizes, multivariable logistic regression |
-| 3 · Data Preparation | [`04_data_preparation`](notebooks/04_data_preparation.ipynb) | Cleaning, feature engineering, leakage analysis, feature-set design |
-| 4 · Modelling | [`05_modeling_classification`](notebooks/05_modeling_classification.ipynb) | 4 models × 3 feature sets (5-fold CV), threshold selection, hold-out evaluation with bootstrap CIs, permutation importance, error analysis |
-| 4 · Modelling | [`06_modeling_segmentation`](notebooks/06_modeling_segmentation.ipynb) | PCA, k selection (elbow, silhouette, Davies–Bouldin, stability), risk-ranked personas, external validation |
-| 5 · Evaluation / 6 · Deployment | [`07_evaluation_and_deployment`](notebooks/07_evaluation_and_deployment.ipynb) | Success-criteria scorecard, limitations, scoring pipeline, hand-off files, monitoring plan |
+| Notebook | What's inside |
+|---|---|
+| [`01_business_and_data_understanding`](notebooks/01_business_and_data_understanding.ipynb) | Problem, objectives, success criteria, ethics, data quality audit (found a hidden duplicate) |
+| [`02_exploratory_data_analysis`](notebooks/02_exploratory_data_analysis.ipynb) | Univariate, bivariate and multivariate EDA |
+| [`03_hypothesis_testing`](notebooks/03_hypothesis_testing.ipynb) | 12 pre-specified hypotheses, assumption checks, Holm correction, effect sizes, multivariable logistic regression |
+| [`04_data_preparation`](notebooks/04_data_preparation.ipynb) | Cleaning, feature engineering, leakage analysis, feature-set design |
+| [`05_modeling_classification`](notebooks/05_modeling_classification.ipynb) | 4 models × 3 feature sets (5-fold CV), threshold selection, hold-out evaluation with bootstrap CIs, permutation importance, error analysis |
+| [`06_modeling_segmentation`](notebooks/06_modeling_segmentation.ipynb) | PCA, k selection (elbow, silhouette, Davies–Bouldin, stability), risk-ranked personas, external validation |
+| [`07_evaluation_and_deployment`](notebooks/07_evaluation_and_deployment.ipynb) | Success-criteria scorecard, limitations, scoring pipeline, hand-off files, monitoring plan |
 
 ## Hypothesis tests at a glance
 
@@ -62,7 +62,7 @@ social-media-and-academics/
 │   ├── raw/students_social_media_addiction.csv   # original survey (705 × 13)
 │   └── processed/                                # generated: cleaned + engineered
 ├── notebooks/
-│   ├── 01 … 07_*.ipynb                           # CRISP-DM phases
+│   ├── 01 … 07_*.ipynb                           # analysis notebooks, in order
 │   └── archive/00_original_analysis.ipynb        # first version, kept for reference
 ├── src/social_media_academics/
 │   ├── config.py        # paths, column groups, feature sets, palette
